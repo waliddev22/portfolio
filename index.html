@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f5">
+  <title>Your Name — Independent Web Developer</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { -webkit-font-smoothing: antialiased; }
+    #image { transition: opacity 220ms ease, transform 500ms ease; }
+    .project-frame:hover #image { transform: scale(1.015); }
+    .arrow-button { transition: background-color 160ms ease, color 160ms ease, transform 160ms ease; }
+    .arrow-button:active { transform: scale(.94); }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-[#f7f7f5] text-neutral-900 font-sans">
+  <main class="mx-auto flex min-h-screen w-full max-w-6xl flex-col justify-center px-6 pt-10 pb-5 sm:px-10 sm:pt-12 sm:pb-6 lg:px-16 lg:pt-16 lg:pb-8">
+    <div class="grid gap-16 lg:grid-cols-[0.85fr_1.15fr] lg:items-center lg:gap-20">
+
+      <!-- Introduction -->
+      <section class="flex flex-col items-center text-center lg:items-start lg:text-left">
+        <p class="mb-8 text-xs font-medium uppercase tracking-[0.2em] text-neutral-500">
+          Independent web developer
+        </p>
+
+        <h1 class="text-5xl font-semibold tracking-[-0.055em] sm:text-6xl lg:text-7xl">
+          Your Name<span class="text-neutral-400">.</span>
+        </h1>
+
+        <p class="mt-7 max-w-sm text-lg leading-8 text-neutral-600 sm:text-xl sm:leading-9">
+          Building fast, practical websites and interfaces.
+        </p>
+
+        <div class="mt-5 flex flex-wrap items-center justify-center gap-3 text-sm sm:mt-6 lg:mt-10 lg:justify-start">
+          <div class="flex items-center gap-2.5">
+            <svg aria-hidden="true" class="h-[18px] w-[18px] text-neutral-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5" width="18" height="14" rx="2"/>
+              <path d="m3.5 7 8.5 6 8.5-6"/>
+            </svg>
+            <a id="email" href="mailto:you@example.com" class="text-neutral-800 transition-colors hover:text-neutral-500">you@example.com</a>
+            <button id="copy" type="button" aria-label="Copy email address" title="Copy email address"
+                    class="rounded p-1.5 text-neutral-400 transition-colors hover:bg-neutral-200/70 hover:text-neutral-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-500">
+              <svg aria-hidden="true" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/>
+              </svg>
+            </button>
+            <span id="status" role="status" aria-live="polite" class="text-xs text-neutral-500"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section aria-label="Selected projects" class="min-w-0">
+        <div class="mb-5 flex flex-col items-center justify-center gap-2 text-center lg:flex-row lg:items-end lg:justify-between lg:text-left">
+          <div>
+            <p class="text-xs font-medium uppercase tracking-[0.18em] text-neutral-500">Projects</p>
+            <h2 id="project-title" class="mt-2 text-xl font-medium tracking-tight sm:text-2xl">Bonfire — Restaurant Website</h2>
+          </div>
+          <span id="count" aria-live="polite" class="pb-1 font-mono text-xs tabular-nums text-neutral-500">01 / 02</span>
+        </div>
+
+        <div class="project-frame group overflow-hidden bg-[#eaeae7]">
+          <div class="relative aspect-[4/3] overflow-hidden sm:aspect-[16/10]">
+            <div id="placeholder" class="absolute inset-0 grid place-items-center px-6 text-center text-sm text-neutral-500">
+              Project preview
+            </div>
+            <img id="image" alt="" class="relative z-10 h-full w-full object-cover" loading="eager">
+          </div>
+          <div class="flex items-center justify-between gap-4 border-t border-neutral-300/80 px-4 py-3 sm:px-5 sm:py-4">
+            <a id="demo" href="https://example.com" target="_blank" rel="noopener noreferrer"
+               class="group inline-flex items-center gap-2 text-sm font-medium text-neutral-900 transition-colors hover:text-neutral-500">
+              View live project
+              <svg aria-hidden="true" class="h-4 w-4 transition-transform group-hover:translate-x-1" viewBox="0 0 16 16" fill="none">
+                <path d="M3 8h10m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <div class="flex shrink-0 items-center gap-1">
+              <button id="prev" type="button" aria-label="Previous project"
+                      class="arrow-button grid h-9 w-9 place-items-center rounded-full text-neutral-600 hover:bg-neutral-200 hover:text-neutral-950 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-500">
+                <svg aria-hidden="true" class="h-4 w-4" viewBox="0 0 20 20" fill="none"><path d="M16 10H4m5 5-5-5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button id="next" type="button" aria-label="Next project"
+                      class="arrow-button grid h-9 w-9 place-items-center rounded-full text-neutral-600 hover:bg-neutral-200 hover:text-neutral-950 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-500">
+                <svg aria-hidden="true" class="h-4 w-4" viewBox="0 0 20 20" fill="none"><path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="mt-10 border-t border-neutral-200 pt-5 text-center text-xs text-neutral-400 sm:mt-12 lg:mt-16 lg:text-left">
+      <p>© <span id="year"></span> Your Name</p>
+    </footer>
+  </main>
+
+  <script>
+    // Replace these examples with your own projects.
+    const projects = [
+      { name: "Bonfire — Restaurant Website", image: "project1.png", url: "https://example.com" },
+      { name: "Personal Portfolio", image: "project2.png", url: "https://example.com" },
+    ];
+
+    const $ = id => document.getElementById(id);
+    let current = 0;
+    let statusTimer;
+
+    function show(index) {
+      if (!projects.length) return;
+
+      current = (index + projects.length) % projects.length;
+      const project = projects[current];
+      const image = $("image");
+
+      image.hidden = false;
+      image.style.opacity = "0";
+      image.src = project.image;
+      image.alt = `${project.name} website preview`;
+
+      $("placeholder").textContent = `${project.name} preview`;
+      $("project-title").textContent = project.name;
+      $("demo").href = project.url;
+      $("count").textContent = `${String(current + 1).padStart(2, "0")} / ${String(projects.length).padStart(2, "0")}`;
+
+      $("prev").disabled = projects.length < 2;
+      $("next").disabled = projects.length < 2;
+    }
+
+    $("image").addEventListener("load", () => {
+      $("image").style.opacity = "1";
+      $("placeholder").classList.add("hidden");
+    });
+
+    $("image").addEventListener("error", () => {
+      $("image").hidden = true;
+      $("placeholder").classList.remove("hidden");
+    });
+
+    $("prev").addEventListener("click", () => show(current - 1));
+    $("next").addEventListener("click", () => show(current + 1));
+
+    $("copy").addEventListener("click", async () => {
+      const status = $("status");
+      try {
+        await navigator.clipboard.writeText($("email").textContent.trim());
+        status.textContent = "Copied";
+      } catch {
+        status.textContent = "Copy unavailable";
+      }
+
+      clearTimeout(statusTimer);
+      statusTimer = setTimeout(() => status.textContent = "", 1800);
+    });
+
+    $("year").textContent = new Date().getFullYear();
+    show(0);
+  </script>
+</body>
+</html>
