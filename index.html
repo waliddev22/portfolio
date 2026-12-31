@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,19 +8,46 @@
   <title>Walid El Ahmadi — Independent Web Developer</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <style>
-    html { scroll-behavior: smooth; }
-    body { -webkit-font-smoothing: antialiased; }
-    #image { transition: opacity 220ms ease, transform 500ms ease; }
-    .project-frame:hover #image { transform: scale(1.015); }
-    .arrow-button { transition: background-color 160ms ease, color 160ms ease, transform 160ms ease; }
-    .arrow-button:active { transform: scale(.94); }
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      -webkit-font-smoothing: antialiased;
+    }
+
+    #image {
+      transition: opacity 220ms ease, transform 500ms ease;
+    }
+
+    .project-frame:hover #image {
+      transform: scale(1.015);
+    }
+
+    .arrow-button {
+      transition: background-color 160ms ease, color 160ms ease, transform 160ms ease;
+    }
+
+    .arrow-button:active {
+      transform: scale(.94);
+    }
+
     @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+      }
     }
   </style>
 </head>
+
 <body class="min-h-screen bg-[#f7f7f5] text-neutral-900 font-sans">
-  <main class="mx-auto flex min-h-screen w-full max-w-7xl flex-col justify-center px-5 pt-5 pb-5 sm:px-10 sm:pt-12 sm:pb-6 lg:px-16 lg:pt-16 lg:pb-8">
+  <main
+    class="mx-auto flex min-h-screen w-full max-w-7xl flex-col justify-center px-5 pt-5 pb-5 sm:px-10 sm:pt-12 sm:pb-6 lg:px-16 lg:pt-16 lg:pb-8">
     <div class="grid gap-16 lg:grid-cols-[0.85fr_1.15fr] lg:items-center lg:gap-10">
 
       <!-- Introduction -->
@@ -33,20 +61,24 @@
         </h1>
 
         <p class="mt-7 max-w-sm text-lg leading-8 text-neutral-600 sm:text-xl sm:leading-9">
-          Building fast, practical websites and interfaces.
+          Building fast and practical websites.
         </p>
 
         <div class="mt-5 flex flex-wrap items-center justify-center gap-3 text-sm sm:mt-6 lg:mt-10 lg:justify-start">
           <div class="flex items-center gap-2.5">
-            <svg aria-hidden="true" class="h-[18px] w-[18px] text-neutral-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="3" y="5" width="18" height="14" rx="2"/>
-              <path d="m3.5 7 8.5 6 8.5-6"/>
+            <svg aria-hidden="true" class="h-[18px] w-[18px] text-neutral-500" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="m3.5 7 8.5 6 8.5-6" />
             </svg>
-            <a id="email" href="mailto:walidelahmadi22@gmail.com" class="text-neutral-800 transition-colors hover:text-neutral-500">walidelahmadi22@gmail.com</a>
+            <a id="email" href="mailto:walidelahmadi22@gmail.com"
+              class="text-neutral-800 transition-colors hover:text-neutral-500">walidelahmadi22@gmail.com</a>
             <button id="copy" type="button" aria-label="Copy email address" title="Copy email address"
-                    class="rounded p-1.5 text-neutral-400 transition-colors hover:bg-neutral-200/70 hover:text-neutral-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-500">
-              <svg aria-hidden="true" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/>
+              class="rounded p-1.5 text-neutral-400 transition-colors hover:bg-neutral-200/70 hover:text-neutral-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-500">
+              <svg aria-hidden="true" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="8" y="8" width="12" height="12" rx="2" />
+                <path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3" />
               </svg>
             </button>
             <span id="status" role="status" aria-live="polite" class="text-xs text-neutral-500"></span>
@@ -58,52 +90,43 @@
       <section aria-label="Selected project" class="min-w-0 text-center">
         <div class="mb-5 text-center">
           <p class="text-xs font-medium uppercase tracking-[0.18em] text-neutral-500">&lt; Project /&gt;</p>
-          <h2 id="project-title" class="mt-2 text-xl font-medium tracking-tight sm:text-2xl">The Burger Shop — Restaurant Website</h2>
+          <h2 id="project-title" class="mt-2 text-xl font-medium tracking-tight sm:text-2xl">The Burger Shop —
+            Restaurant Website</h2>
         </div>
 
         <div class="project-frame group overflow-hidden">
           <div class="relative overflow-hidden">
-            <div id="placeholder" class="absolute inset-0 grid place-items-center px-6 text-center text-sm text-neutral-500">
+            <div id="placeholder"
+              class="absolute inset-0 grid place-items-center px-6 text-center text-sm text-neutral-500">
               Project preview
             </div>
             <img id="image" alt="" class="relative z-10 h-full w-full object-contain" loading="eager">
           </div>
-          
+
           <div class="flex items-center justify-center mb-2 gap-4">
             <span>Built with</span>
             <!-- Laravel -->
-            <img
-                src="https://cdn.simpleicons.org/laravel/FF2D20"
-                alt="Laravel"
-                class="w-6 h-6"
-                title="Laravel"
-            >
+            <img src="https://cdn.simpleicons.org/laravel/FF2D20" alt="Laravel" class="w-6 h-6" title="Laravel">
 
             <!-- Tailwind CSS -->
-            <img
-                src="https://cdn.simpleicons.org/tailwindcss/06B6D4"
-                alt="Tailwind CSS"
-                class="w-6 h-6"
-                title="Tailwind CSS"
-            >
+            <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="Tailwind CSS" class="w-6 h-6"
+              title="Tailwind CSS">
 
             <!-- JavaScript -->
-            <img
-                src="https://cdn.simpleicons.org/javascript/F7DF1E"
-                alt="JavaScript"
-                class="w-6 h-6"
-                title="JavaScript"
-            >
+            <img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" class="w-6 h-6"
+              title="JavaScript">
             <!-- <br />
             <p>The menu is fetched live from a Square testing account</p> -->
-        </div>
+          </div>
 
           <div class="flex justify-center border-t border-neutral-300/80 px-4 py-3 text-center sm:px-5 sm:py-4">
             <a id="demo" href="https://example.com" target="_blank" rel="noopener noreferrer"
-               class="group font-semibold inline-flex items-center gap-2 text-sm font-medium text-neutral-900 transition-colors hover:text-neutral-500">
+              class="group font-semibold inline-flex items-center gap-2 text-sm font-medium text-neutral-900 transition-colors hover:text-neutral-500">
               View live project
-              <svg aria-hidden="true" class="h-4 w-4 transition-transform group-hover:translate-x-1" viewBox="0 0 16 16" fill="none">
-                <path d="M3 8h10m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              <svg aria-hidden="true" class="h-4 w-4 transition-transform group-hover:translate-x-1" viewBox="0 0 16 16"
+                fill="none">
+                <path d="M3 8h10m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
+                  stroke-linejoin="round" />
               </svg>
             </a>
           </div>
@@ -111,7 +134,8 @@
       </section>
     </div>
 
-    <footer class="mt-10 border-t border-neutral-200 pt-5 text-center text-xs text-neutral-400 sm:mt-12 lg:mt-16 lg:text-left">
+    <footer
+      class="mt-10 border-t border-neutral-200 pt-5 text-center text-xs text-neutral-400 sm:mt-12 lg:mt-16 lg:text-left">
       <p>© <span id="year"></span> Walid El Ahmadi</p>
     </footer>
   </main>
@@ -164,4 +188,5 @@
     showProject();
   </script>
 </body>
+
 </html>
